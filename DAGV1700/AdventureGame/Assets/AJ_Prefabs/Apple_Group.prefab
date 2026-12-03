@@ -134,6 +134,10 @@ PrefabInstance:
       value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 338003611562631118, guid: 76a08f7b298e97b4eb583a1659114774, type: 3}
+      propertyPath: triggerEvent.m_PersistentCalls.m_Calls.Array.data[4].m_Mode
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 338003611562631118, guid: 76a08f7b298e97b4eb583a1659114774, type: 3}
       propertyPath: triggerEvent.m_PersistentCalls.m_Calls.Array.data[2].m_Target
       value: 
       objectReference: {fileID: 7698239709616377971}
@@ -141,6 +145,10 @@ PrefabInstance:
       propertyPath: triggerEvent.m_PersistentCalls.m_Calls.Array.data[3].m_Target
       value: 
       objectReference: {fileID: 304725989119473056}
+    - target: {fileID: 338003611562631118, guid: 76a08f7b298e97b4eb583a1659114774, type: 3}
+      propertyPath: triggerEvent.m_PersistentCalls.m_Calls.Array.data[4].m_Target
+      value: 
+      objectReference: {fileID: 1104979683270820745}
     - target: {fileID: 338003611562631118, guid: 76a08f7b298e97b4eb583a1659114774, type: 3}
       propertyPath: awakeEvent.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
       value: 2
@@ -154,12 +162,20 @@ PrefabInstance:
       value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 338003611562631118, guid: 76a08f7b298e97b4eb583a1659114774, type: 3}
+      propertyPath: triggerEvent.m_PersistentCalls.m_Calls.Array.data[4].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 338003611562631118, guid: 76a08f7b298e97b4eb583a1659114774, type: 3}
       propertyPath: triggerEvent.m_PersistentCalls.m_Calls.Array.data[2].m_MethodName
       value: Play
       objectReference: {fileID: 0}
     - target: {fileID: 338003611562631118, guid: 76a08f7b298e97b4eb583a1659114774, type: 3}
       propertyPath: triggerEvent.m_PersistentCalls.m_Calls.Array.data[3].m_MethodName
       value: Emit
+      objectReference: {fileID: 0}
+    - target: {fileID: 338003611562631118, guid: 76a08f7b298e97b4eb583a1659114774, type: 3}
+      propertyPath: triggerEvent.m_PersistentCalls.m_Calls.Array.data[4].m_MethodName
+      value: 
       objectReference: {fileID: 0}
     - target: {fileID: 338003611562631118, guid: 76a08f7b298e97b4eb583a1659114774, type: 3}
       propertyPath: awakeEvent.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
@@ -170,11 +186,23 @@ PrefabInstance:
       value: UnityEngine.ParticleSystem, UnityEngine
       objectReference: {fileID: 0}
     - target: {fileID: 338003611562631118, guid: 76a08f7b298e97b4eb583a1659114774, type: 3}
+      propertyPath: triggerEvent.m_PersistentCalls.m_Calls.Array.data[4].m_TargetAssemblyTypeName
+      value: UnityEngine.ParticleSystem, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 338003611562631118, guid: 76a08f7b298e97b4eb583a1659114774, type: 3}
       propertyPath: triggerEvent.m_PersistentCalls.m_Calls.Array.data[3].m_Arguments.m_IntArgument
       value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 338003611562631118, guid: 76a08f7b298e97b4eb583a1659114774, type: 3}
+      propertyPath: triggerEvent.m_PersistentCalls.m_Calls.Array.data[4].m_Arguments.m_IntArgument
+      value: 20
+      objectReference: {fileID: 0}
+    - target: {fileID: 338003611562631118, guid: 76a08f7b298e97b4eb583a1659114774, type: 3}
       propertyPath: triggerEvent.m_PersistentCalls.m_Calls.Array.data[3].m_Arguments.m_FloatArgument
+      value: 0.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 338003611562631118, guid: 76a08f7b298e97b4eb583a1659114774, type: 3}
+      propertyPath: triggerEvent.m_PersistentCalls.m_Calls.Array.data[4].m_Arguments.m_FloatArgument
       value: 0.1
       objectReference: {fileID: 0}
     - target: {fileID: 338003611562631118, guid: 76a08f7b298e97b4eb583a1659114774, type: 3}
@@ -183,6 +211,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 338003611562631118, guid: 76a08f7b298e97b4eb583a1659114774, type: 3}
       propertyPath: triggerEvent.m_PersistentCalls.m_Calls.Array.data[3].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 338003611562631118, guid: 76a08f7b298e97b4eb583a1659114774, type: 3}
+      propertyPath: triggerEvent.m_PersistentCalls.m_Calls.Array.data[4].m_Arguments.m_ObjectArgumentAssemblyTypeName
       value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
     - target: {fileID: 4014033453984197157, guid: 76a08f7b298e97b4eb583a1659114774, type: 3}
@@ -235,6 +267,17 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 76a08f7b298e97b4eb583a1659114774, type: 3}
+--- !u!114 &1104979683270820745 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8897670111137954908, guid: 76a08f7b298e97b4eb583a1659114774, type: 3}
+  m_PrefabInstance: {fileID: 8372036642312912853}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 05a64b5f6b3833d4b8026006a4c5a036, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Coin
 --- !u!4 &5443205302335208437 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4586164816127394848, guid: 76a08f7b298e97b4eb583a1659114774, type: 3}
