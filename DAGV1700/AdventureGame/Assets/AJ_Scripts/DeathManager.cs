@@ -7,12 +7,14 @@ public class DeathManager : MonoBehaviour
 
     private bool isDead = false;
 
+    public string DeathScreen = "DeathScreen";
+
     void Update()
     {
         if (playerHealth.Value <= 0 && !isDead)
         {
             isDead = true;
-            sceneLoader.LoadDeathScreen();
+            sceneLoader.LoadScene(DeathScreen);
         }
     }
 }
